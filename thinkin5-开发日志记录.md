@@ -18,13 +18,13 @@ Welcome to the thinkin5 wiki!
 
 3、创建目录 controller 到 application 目录中，并且创建 Index 控制器文件 Index.php. 文件内容如下：
 
-`namespace app\controller;
+`namespace app\controller;`
 
-class Index {
-    pulic function index() {
-        echo __CLASS__ . __FUNCTION__;
-    }
-}`
+`class Index {`
+   `pulic function index() {`
+       `echo __CLASS__ . __FUNCTION__;`
+   `}`
+`}`
 
 4、配置文件 application/database.php，填写对应的 MySQL 服务器地址，以及 account&password；
 
