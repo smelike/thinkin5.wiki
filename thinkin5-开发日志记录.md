@@ -1,7 +1,9 @@
 Welcome to the thinkin5 wiki!
 
 学习 thinkphp5 框架的主要目的：
+
 thinkphp 5 框架
+
 1、主要目的是把 thinkphp 5 框架用起来，使用到项目中。遇到其他相类似的 php mvc 框架，能够做到马上上手，如：codeigniter，yii，cakephp 等。
 
 2、有余力者，可以去了解 thinkphp 5 框架的执行流程，如：url 规则处理，数据过滤，model，安全处理，mysql 操作封装等等 
